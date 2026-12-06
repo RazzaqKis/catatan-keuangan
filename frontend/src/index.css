@@ -1,0 +1,210 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  color: #15251f;
+  background: #f7f8f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+:root.dark {
+  color-scheme: dark;
+  color: #e6eee9;
+  background: #111a15;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .desktop-sidebar {
+    left: max(0px, calc((100vw - 1600px) / 2));
+  }
+}
+
+.dark .bg-canvas {
+  background-color: #111a15;
+}
+
+.dark .bg-white {
+  background-color: #18231d;
+}
+
+.dark .bg-stone-50 {
+  background-color: #202c25;
+}
+
+.dark .bg-stone-100 {
+  background-color: #2a372f;
+}
+
+.dark .bg-mint {
+  background-color: #1d3b2d;
+}
+
+.dark .bg-emerald-50,
+.dark .bg-\[\#eaf5ee\] {
+  background-color: #1b392b;
+}
+
+.dark .bg-sky-50 {
+  background-color: #1d3441;
+}
+
+.dark .bg-rose-50 {
+  background-color: #40272d;
+}
+
+.dark .bg-orange-50 {
+  background-color: #3c3023;
+}
+
+.dark .bg-amber-50 {
+  background-color: #3a3420;
+}
+
+.dark .bg-violet-50 {
+  background-color: #302940;
+}
+
+.dark .text-ink {
+  color: #e6eee9;
+}
+
+.dark .text-muted {
+  color: #a4b1a9;
+}
+
+.dark .text-stone-400 {
+  color: #96a39a;
+}
+
+.dark .text-stone-500 {
+  color: #a9b5ad;
+}
+
+.dark .text-stone-600 {
+  color: #c1cbc4;
+}
+
+.dark .text-forest {
+  color: #73d5a5;
+}
+
+.dark .text-emerald-700 {
+  color: #73d5a5;
+}
+
+.dark .text-sky-700 {
+  color: #7fc5e8;
+}
+
+.dark .text-rose-600,
+.dark .text-rose-700 {
+  color: #ff9aa8;
+}
+
+.dark .text-orange-600 {
+  color: #ffb978;
+}
+
+.dark .text-amber-700 {
+  color: #f3cf75;
+}
+
+.dark .text-violet-700 {
+  color: #c3a9ff;
+}
+
+.dark .border-stone-50,
+.dark .border-stone-100 {
+  border-color: #2a382f;
+}
+
+.dark .border-stone-200 {
+  border-color: #3a4940;
+}
+
+.dark .border-emerald-200 {
+  border-color: #315940;
+}
+
+.dark .border-amber-200 {
+  border-color: #68572c;
+}
+
+.dark .border-rose-200 {
+  border-color: #65363e;
+}
+
+.dark .hover\:bg-stone-50:hover,
+.dark .hover\:bg-\[\#fcfdfc\]:hover {
+  background-color: #202c25;
+}
+
+.dark .hover\:bg-stone-100:hover {
+  background-color: #2a372f;
+}
+
+.dark .bg-\[\#fbfcfb\] {
+  background-color: #1d2822;
+}
+
+.dark .bg-\[\#f2f7f3\] {
+  background-color: #1b3025;
+}
+
+.dark .shadow-card {
+  --tw-shadow: 0 8px 30px rgb(0 0 0 / 14%);
+  --tw-shadow-colored: 0 8px 30px var(--tw-shadow-color);
+  box-shadow: var(--tw-shadow);
+}
+
+.dark input,
+.dark select {
+  color-scheme: dark;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  color: #14583e;
+  background: #d7eee1;
+}
+
+.recharts-cartesian-grid-horizontal line:last-child {
+  stroke: transparent;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none;
+}

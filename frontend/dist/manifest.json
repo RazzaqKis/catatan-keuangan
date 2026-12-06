@@ -1,0 +1,15 @@
+{
+  "short_name": "KeuanganKu",
+  "name": "Laporan Keuangan Pribadi",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f7f8f6",
+  "theme_color": "#0f172a",
+  "display": "standalone"
+}
